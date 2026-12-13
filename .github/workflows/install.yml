@@ -20,7 +20,7 @@ jobs:
       HOMEBREW_NO_AUTO_UPDATE: '1'
     steps:
       - name: Install the public Odexy cask
-        run: brew install --cask saivra/odexy/odexy
+        run: brew install --cask odexy-official/odexy/odexy
       - name: Verify the installed bundle
         shell: bash
         run: |

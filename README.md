@@ -1,3 +1,5 @@
+[![Odexy](assets/odexy.png)](https://odexy.app)
+
 # Odexy for macOS
 
 This preview works on Apple silicon and Intel Macs.
